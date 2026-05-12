@@ -60,7 +60,7 @@ export default function LandingPage() {
       }}
       title="Seu jardim começa em um processo bem feito"
       description="Venda, instalação e manutenção de gramados com transparência, técnica e cuidado do orçamento ao pós-serviço. Cada detalhe — do solo à entrega — é pensado para que o resultado dure bonito e saudável."
-      imageSrc="http://img.b2bpic.net/free-photo/concentrated-gardeners-arranging-coniferous-plants-garden-man-woman-wearing-aprons-growing-small-thuja-greenhouse-selective-focus-commercial-gardening-activity-summer-concept_74855-12739.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/concentrated-gardeners-arranging-coniferous-plants-garden-man-woman-wearing-aprons-growing-small-thuja-greenhouse-selective-focus-commercial-gardening-activity-summer-concept_74855-12739.jpg?_wi=1"
       imageAlt="Profissionais cuidando de um gramado"
     />
   </div>
@@ -102,7 +102,7 @@ export default function LandingPage() {
               imageAlt: "Instalação",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/concentrated-gardeners-arranging-coniferous-plants-garden-man-woman-wearing-aprons-growing-small-thuja-greenhouse-selective-focus-commercial-gardening-activity-summer-concept_74855-12739.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/concentrated-gardeners-arranging-coniferous-plants-garden-man-woman-wearing-aprons-growing-small-thuja-greenhouse-selective-focus-commercial-gardening-activity-summer-concept_74855-12739.jpg?_wi=2",
           imageAlt: "lawn grass installation professional",
         },
         {
@@ -136,7 +136,7 @@ export default function LandingPage() {
               imageAlt: "Manutenção",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/women-working-greenhouse-with-green-trees_1157-30883.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/women-working-greenhouse-with-green-trees_1157-30883.jpg?_wi=1",
           imageAlt: "lawn grass installation professional",
         },
       ]}
@@ -241,7 +241,7 @@ export default function LandingPage() {
           name: "Ricardo S.",
           role: "Morador",
           testimonial: "O jardim ficou impecável. A equipe foi muito profissional e transparente no orçamento.",
-          imageSrc: "http://img.b2bpic.net/free-photo/women-working-greenhouse-with-green-trees_1157-30883.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/women-working-greenhouse-with-green-trees_1157-30883.jpg?_wi=2",
         },
         {
           id: "2",
